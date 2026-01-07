@@ -1,0 +1,104 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Fueling for Success">
+  <Header />
+  <main>
+    <div class="container">
+      <div class="content">
+        <h1>Fueling for Success: A Nutrition Guide for 30+ Professionals</h1>
+        <p class="lead">As a professional over 30, your nutritional needs are changing. Learn how to eat for sustained energy, sharp focus, and long-term health.</p>
+        
+        <h2>The Foundation: Macronutrients</h2>
+        <p>Your body needs a balance of protein, carbohydrates, and fats to function optimally. Here's a quick breakdown:</p>
+        <ul>
+          <li><strong>Protein:</strong> Essential for muscle maintenance and repair. Aim for lean sources like chicken, fish, beans, and lentils.</li>
+          <li><strong>Carbohydrates:</strong> Your body's primary energy source. Choose complex carbs like whole grains, fruits, and vegetables over simple sugars.</li>
+          <li><strong>Fats:</strong> Crucial for hormone production and brain health. Opt for healthy fats from avocados, nuts, seeds, and olive oil.</li>
+        </ul>
+
+        <h2>Timing Your Meals for Peak Performance</h2>
+        <p>When you eat is just as important as what you eat. Avoid skipping meals, which can lead to energy crashes and poor concentration. Aim for three balanced meals and one or two healthy snacks throughout the day.</p>
+
+        <h2>Hydration is Key</h2>
+        <p>Dehydration can cause fatigue, headaches, and brain fog. Drink plenty of water throughout the day to stay hydrated and focused.</p>
+      </div>
+      <div class="sidebar">
+        <div class="video-placeholder">
+          <p>Embedded YouTube Video</p>
+        </div>
+        <div class="cta">
+          <h3>Ready to take control of your health?</h3>
+          <p>Download our free e-book, "The 30+ Professional's Guide to Optimal Health."</p>
+          <a href="#" class="button">Download Now</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .container {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    color: white;
+  }
+  .content {
+    flex: 2;
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 8px;
+  }
+  .sidebar {
+    flex: 1;
+  }
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .lead {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+  }
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  ul {
+    list-style: disc;
+    padding-left: 2rem;
+    margin-bottom: 2rem;
+  }
+  .video-placeholder {
+    background: #334155;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+  }
+  .cta {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+  }
+  .button {
+    display: inline-block;
+    background: #38bdf8;
+    color: #1e293b;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 1rem;
+  }
+</style>

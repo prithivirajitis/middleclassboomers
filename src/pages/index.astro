@@ -1,11 +1,30 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import BlogPost from '../components/BlogPost.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const posts = await Astro.glob('./posts/*.md');
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Middle Class Boomers - Blog">
+  <Header />
+  <main class="container mx-auto px-6 md:px-10 py-12">
+    <section class="text-center mb-12">
+      <h1 class="text-4xl md:text-6xl font-bold text-lightest-slate mb-4">Action-Oriented Living</h1>
+      <p class="text-lg text-slate max-w-2xl mx-auto">A blog for middle-class boomers focusing on connection, fuel, movement, balance, recovery, and space.</p>
+    </section>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {posts.map(post => (
+        <BlogPost 
+          url={post.url} 
+          title={post.frontmatter.title} 
+          description={post.frontmatter.description} 
+          date={post.frontmatter.date} 
+        />
+      ))}
+    </div>
+  </main>
+  <Footer />
 </Layout>
